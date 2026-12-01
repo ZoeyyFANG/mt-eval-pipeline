@@ -194,5 +194,8 @@
   "promoBanner.withExcalidrawPlus": "with Excalidraw+",
   "promoBanner.excalidrawPlusMcp": "Excalidraw+ MCP",
   "promoBanner.cli": "Excalidraw CLI",
-  "promoBanner.cliTagline": "for humans & AI"
+  "promoBanner.cliTagline": "for humans & AI",
+  "labels.tryExcalidrawPlus": "Try Excalidraw+",
+  "toast.pastedAsTextElements": "Pasted as separate text elements.",
+  "toast.pasteAsSingleText": "Paste as a single text element"
 }

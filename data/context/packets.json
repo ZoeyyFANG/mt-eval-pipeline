@@ -24,8 +24,8 @@
     "usage": [
       {
         "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 89,
-        "snippet": "      </span>\n      <span className=\"plus-banner__text\">\n        <span className=\"plus-banner__title\">\n          {isSignedIn ? t(\"labels.signIn\") : t(promo.title)}\n        </span>\n        {!isSignedIn && (\n          <span className=\"plus-banner__subtitle\">{t(promo.subtitle)}</span>"
+        "line": 26,
+        "snippet": "      <span className=\"plus-banner__icon\">{PlusPromoIcon}</span>\n      <span className=\"plus-banner__text\">\n        <span className=\"plus-banner__title\">\n          {isSignedIn ? t(\"labels.signIn\") : t(\"labels.tryExcalidrawPlus\")}\n        </span>\n        {!isSignedIn && (\n          <span className=\"plus-banner__subtitle\">"
       },
       {
         "file": "excalidraw-app/components/AppMainMenu.tsx",
@@ -53,6 +53,36 @@
     "commit_subject": "feat(app): label E+ banner Upgrade / Sign in (#12204)",
     "pr": 12204,
     "pr_url": "https://github.com/excalidraw/excalidraw/pull/12204"
+  },
+  "labels.tryExcalidrawPlus": {
+    "source_en": "Try Excalidraw+",
+    "usage": [
+      {
+        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
+        "line": 26,
+        "snippet": "      <span className=\"plus-banner__icon\">{PlusPromoIcon}</span>\n      <span className=\"plus-banner__text\">\n        <span className=\"plus-banner__title\">\n          {isSignedIn ? t(\"labels.signIn\") : t(\"labels.tryExcalidrawPlus\")}\n        </span>\n        {!isSignedIn && (\n          <span className=\"plus-banner__subtitle\">"
+      }
+    ],
+    "usage_match": "exact",
+    "commit": "5681e7d8be",
+    "commit_subject": "revert(app): restore simple eplus banner (#12735)",
+    "pr": 12735,
+    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12735"
+  },
+  "labels.plusFreeTrial": {
+    "source_en": "14-day free trial",
+    "usage": [
+      {
+        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
+        "line": 30,
+        "snippet": "        </span>\n        {!isSignedIn && (\n          <span className=\"plus-banner__subtitle\">\n            {t(\"labels.plusFreeTrial\")}\n          </span>\n        )}\n      </span>"
+      }
+    ],
+    "usage_match": "exact",
+    "commit": "5681e7d8be",
+    "commit_subject": "revert(app): restore simple eplus banner (#12735)",
+    "pr": 12735,
+    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12735"
   },
   "labels.paste": {
     "source_en": "Paste",
@@ -4708,7 +4738,7 @@
     "usage": [
       {
         "file": "packages/excalidraw/components/App.clipboard.ts",
-        "line": 416,
+        "line": 421,
         "snippet": "            if (error.cause === \"FETCH_ERROR\") {\n              errorMessage = t(\"errors.failedToFetchImage\");\n            } else if (error.cause === \"UNSUPPORTED\") {\n              errorMessage = t(\"errors.unsupportedFileType\");\n            }\n            return { errorMessage };\n          }"
       },
       {
@@ -4783,7 +4813,7 @@
     "usage": [
       {
         "file": "packages/excalidraw/components/App.clipboard.ts",
-        "line": 414,
+        "line": 419,
         "snippet": "          } catch (error: any) {\n            let errorMessage = error.message;\n            if (error.cause === \"FETCH_ERROR\") {\n              errorMessage = t(\"errors.failedToFetchImage\");\n            } else if (error.cause === \"UNSUPPORTED\") {\n              errorMessage = t(\"errors.unsupportedFileType\");\n            }"
       }
     ],
@@ -4878,7 +4908,7 @@
     "usage": [
       {
         "file": "packages/excalidraw/components/App.clipboard.ts",
-        "line": 179,
+        "line": 184,
         "snippet": "      if (this.app.isToolSupported(\"image\")) {\n        await this.app.insertImages(imageFiles, sceneX, sceneY);\n      } else {\n        this.app.setState({ errorMessage: t(\"errors.imageToolNotSupported\") });\n      }\n      return;\n    }"
       },
       {
@@ -8371,8 +8401,8 @@
     "usage": [
       {
         "file": "packages/excalidraw/components/App.clipboard.ts",
-        "line": 619,
-        "snippet": "    const [textElement] = textElements;\n    if (!isPlainPaste && getTextLines(textElement).length > 1) {\n      this.splitToast = {\n        message: t(\"toast.pastedAsSingleText\"),\n        action: {\n          label: t(\"toast.splitIntoTextElements\"),\n          onClick: () => {"
+        "line": 668,
+        "snippet": "    } else if (getTextLines(textElements[0]).length > 1) {\n      const [{ id }] = textElements;\n      this.showPasteToast(\n        t(\"toast.pastedAsSingleText\"),\n        t(\"toast.splitIntoTextElements\"),\n        () => {\n          EditorLocalStorage.set("
       }
     ],
     "usage_match": "exact",
@@ -8386,8 +8416,8 @@
     "usage": [
       {
         "file": "packages/excalidraw/components/App.clipboard.ts",
-        "line": 621,
-        "snippet": "      this.splitToast = {\n        message: t(\"toast.pastedAsSingleText\"),\n        action: {\n          label: t(\"toast.splitIntoTextElements\"),\n          onClick: () => {\n            this.splitTextIntoLines(textElement.id);\n            // the button's gone with the toast, and the focus with it"
+        "line": 669,
+        "snippet": "      const [{ id }] = textElements;\n      this.showPasteToast(\n        t(\"toast.pastedAsSingleText\"),\n        t(\"toast.splitIntoTextElements\"),\n        () => {\n          EditorLocalStorage.set(\n            EDITOR_LS_KEYS.PASTE_TEXT_AS_LINES,"
       }
     ],
     "usage_match": "exact",
@@ -8395,6 +8425,36 @@
     "commit_subject": "feat(editor): paste multiline text as a single element, with a toast to split it into lines (#12712)",
     "pr": 12712,
     "pr_url": "https://github.com/excalidraw/excalidraw/pull/12712"
+  },
+  "toast.pastedAsTextElements": {
+    "source_en": "Pasted as separate text elements.",
+    "usage": [
+      {
+        "file": "packages/excalidraw/components/App.clipboard.ts",
+        "line": 655,
+        "snippet": "    if (textElements.length > 1 && single) {\n      const lineIds = textElements.map((element) => element.id);\n      this.showPasteToast(\n        t(\"toast.pastedAsTextElements\"),\n        t(\"toast.pasteAsSingleText\"),\n        () => {\n          EditorLocalStorage.delete("
+      }
+    ],
+    "usage_match": "exact",
+    "commit": "b55c9ee92e",
+    "commit_subject": "feat(editor): remember pasting multiline text split into lines (#12737)",
+    "pr": 12737,
+    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12737"
+  },
+  "toast.pasteAsSingleText": {
+    "source_en": "Paste as a single text element",
+    "usage": [
+      {
+        "file": "packages/excalidraw/components/App.clipboard.ts",
+        "line": 656,
+        "snippet": "      const lineIds = textElements.map((element) => element.id);\n      this.showPasteToast(\n        t(\"toast.pastedAsTextElements\"),\n        t(\"toast.pasteAsSingleText\"),\n        () => {\n          EditorLocalStorage.delete(\n            EDITOR_LS_KEYS.PASTE_TEXT_AS_LINES,"
+      }
+    ],
+    "usage_match": "exact",
+    "commit": "b55c9ee92e",
+    "commit_subject": "feat(editor): remember pasting multiline text split into lines (#12737)",
+    "pr": 12737,
+    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12737"
   },
   "toast.unableToEmbed": {
     "source_en": "Embedding this url is currently not allowed. Raise an issue on GitHub to request the url whitelisted",
@@ -10501,145 +10561,5 @@
     "commit_subject": "fix: small tweaks to shortcut hints (#10214)",
     "pr": 10214,
     "pr_url": "https://github.com/excalidraw/excalidraw/pull/10214"
-  },
-  "promoBanner.presentations": {
-    "source_en": "Presentations",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 32,
-        "snippet": "  {\n    href: plusLink(\"guestBanner_presentations\"),\n    icon: presentationIcon,\n    title: \"promoBanner.presentations\",\n    subtitle: \"promoBanner.withExcalidrawPlus\",\n  },\n  {"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.mcp": {
-    "source_en": "Draw with AI",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 38,
-        "snippet": "  {\n    href: plusLink(\"guestBanner_mcp\"),\n    icon: brainIcon,\n    title: \"promoBanner.mcp\",\n    subtitle: \"promoBanner.excalidrawPlusMcp\",\n  },\n  {"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.comments": {
-    "source_en": "Make comments",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 44,
-        "snippet": "  {\n    href: plusLink(\"guestBanner_comments\"),\n    icon: messageCircleIcon,\n    title: \"promoBanner.comments\",\n    subtitle: \"promoBanner.withExcalidrawPlus\",\n  },\n  {"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.teams": {
-    "source_en": "Work in a team",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 50,
-        "snippet": "  {\n    href: plusLink(\"guestBanner_teams\"),\n    icon: usersIcon,\n    title: \"promoBanner.teams\",\n    subtitle: \"promoBanner.withExcalidrawPlus\",\n  },\n  {"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.voiceChat": {
-    "source_en": "Voice chat",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 56,
-        "snippet": "  {\n    href: plusLink(\"guestBanner_voice\"),\n    icon: microphoneIcon,\n    title: \"promoBanner.voiceChat\",\n    subtitle: \"promoBanner.withExcalidrawPlus\",\n  },\n  {"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.withExcalidrawPlus": {
-    "source_en": "with Excalidraw+",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 33,
-        "snippet": "    href: plusLink(\"guestBanner_presentations\"),\n    icon: presentationIcon,\n    title: \"promoBanner.presentations\",\n    subtitle: \"promoBanner.withExcalidrawPlus\",\n  },\n  {\n    href: plusLink(\"guestBanner_mcp\"),"
-      },
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 45,
-        "snippet": "    href: plusLink(\"guestBanner_comments\"),\n    icon: messageCircleIcon,\n    title: \"promoBanner.comments\",\n    subtitle: \"promoBanner.withExcalidrawPlus\",\n  },\n  {\n    href: plusLink(\"guestBanner_teams\"),"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.excalidrawPlusMcp": {
-    "source_en": "Excalidraw+ MCP",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 39,
-        "snippet": "    href: plusLink(\"guestBanner_mcp\"),\n    icon: brainIcon,\n    title: \"promoBanner.mcp\",\n    subtitle: \"promoBanner.excalidrawPlusMcp\",\n  },\n  {\n    href: plusLink(\"guestBanner_comments\"),"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.cli": {
-    "source_en": "Excalidraw CLI",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 62,
-        "snippet": "  {\n    href: \"https://github.com/excalidraw/cli\",\n    icon: codeIcon,\n    title: \"promoBanner.cli\",\n    subtitle: \"promoBanner.cliTagline\",\n    className: \"plus-banner--blue\",\n  },"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
-  },
-  "promoBanner.cliTagline": {
-    "source_en": "for humans & AI",
-    "usage": [
-      {
-        "file": "excalidraw-app/components/ExcalidrawPlusPromoBanner.tsx",
-        "line": 63,
-        "snippet": "    href: \"https://github.com/excalidraw/cli\",\n    icon: codeIcon,\n    title: \"promoBanner.cli\",\n    subtitle: \"promoBanner.cliTagline\",\n    className: \"plus-banner--blue\",\n  },\n];"
-      }
-    ],
-    "usage_match": "exact",
-    "commit": "9fbeaed54a",
-    "commit_subject": "feat(app): rotate promo banner messages per editor load (#12664)",
-    "pr": 12664,
-    "pr_url": "https://github.com/excalidraw/excalidraw/pull/12664"
   }
 }

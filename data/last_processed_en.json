@@ -782,5 +782,17 @@
   "promoBanner.cliTagline": {
     "text_hash": "a441d6837d0d",
     "last_run_id": "20261125T010930Z_a74bb8e"
+  },
+  "labels.tryExcalidrawPlus": {
+    "text_hash": "8d6a1b24e40c",
+    "last_run_id": "20261201T054801Z_40f57a4"
+  },
+  "toast.pastedAsTextElements": {
+    "text_hash": "c442eaad7315",
+    "last_run_id": "20261201T054801Z_40f57a4"
+  },
+  "toast.pasteAsSingleText": {
+    "text_hash": "3d950e154685",
+    "last_run_id": "20261201T054801Z_40f57a4"
   }
 }
