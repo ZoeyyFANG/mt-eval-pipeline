@@ -1,9 +1,11 @@
 {
-  "commit": "eaa7fa32a6645ae9da57eda548e838d0e2a024a1",
+  "commit": "b55c9ee92e0cb81429041871d57fbbf10d1b443a",
   "strings": {
     "labels.signUp": "Sign up",
     "labels.signIn": "Sign in",
     "labels.upgrade": "Upgrade",
+    "labels.tryExcalidrawPlus": "Try Excalidraw+",
+    "labels.plusFreeTrial": "14-day free trial",
     "labels.paste": "Paste",
     "labels.pasteAsPlaintext": "Paste as plaintext",
     "labels.pasteCharts": "Paste charts",
@@ -511,6 +513,8 @@
     "toast.selection": "selection",
     "toast.pastedAsSingleText": "Pasted as a single text element.",
     "toast.splitIntoTextElements": "Split into separate text elements",
+    "toast.pastedAsTextElements": "Pasted as separate text elements.",
+    "toast.pasteAsSingleText": "Paste as a single text element",
     "toast.unableToEmbed": "Embedding this url is currently not allowed. Raise an issue on GitHub to request the url whitelisted",
     "toast.unrecognizedLinkFormat": "The link you embedded does not match the expected format. Please try to paste the 'embed' string provided by the source site",
     "toast.elementLinkCopied": "Link copied to clipboard",
@@ -646,15 +650,6 @@
     "keys.shift": "Shift",
     "keys.spacebar": "Space",
     "keys.delete": "Delete",
-    "keys.mmb": "Scroll wheel",
-    "promoBanner.presentations": "Presentations",
-    "promoBanner.mcp": "Draw with AI",
-    "promoBanner.comments": "Make comments",
-    "promoBanner.teams": "Work in a team",
-    "promoBanner.voiceChat": "Voice chat",
-    "promoBanner.withExcalidrawPlus": "with Excalidraw+",
-    "promoBanner.excalidrawPlusMcp": "Excalidraw+ MCP",
-    "promoBanner.cli": "Excalidraw CLI",
-    "promoBanner.cliTagline": "for humans & AI"
+    "keys.mmb": "Scroll wheel"
   }
 }
