@@ -1,19 +1,55 @@
 ﻿string_id,source_text,text_hash,stratum,tags,batch,has_placeholder,tier,first_seen_run_id
-mermaid.description,"<flowchartLink>Flowcharts</flowchartLink>, <sequenceLink>Sequence</sequenceLink>, <classLink>Class</classLink>, <stateLink>State</stateLink> and <erdLink>Entity Relationship</erdLink> diagrams, <ganttLink>Gantt charts</ganttLink>, <quadrantLink>Quadrant charts</quadrantLink> and <timelineLink>Timelines</timelineLink> are converted to Excalidraw elements. Other types are inserted as an image.",7737ec3f9dad,placeholder_markup,markup;long,2,1,,20261125T010930Z_a74bb8e
-labels.showHints,Toolbar hints,41b136b31197,short,short,4,0,,20261125T010930Z_a74bb8e
-labels.minimap,Minimap,4bad6cff07d2,,,,0,,20261125T010930Z_a74bb8e
-labels.zoom,Zoom,509c517ede79,,,,0,,20261125T010930Z_a74bb8e
-labels.toggleAutoResize,Toggle text auto-resizing,d4f4e380a4ea,,,,0,,20261125T010930Z_a74bb8e
-buttons.zoomToFit,Zoom to fit,543f1a829dea,,,,0,,20261125T010930Z_a74bb8e
-hints.toggleTextAutoResize,{{shortcut}} to toggle text auto-resize,3830fa1efa84,,,,1,,20261125T010930Z_a74bb8e
-toast.pastedAsSingleText,Pasted as a single text element.,b12c42344949,,,,0,,20261125T010930Z_a74bb8e
-toast.splitIntoTextElements,Split into separate text elements,9c7fe24593fb,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.presentations,Presentations,cf31f39501ec,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.mcp,Draw with AI,d3aa22970a81,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.comments,Make comments,a6fde500b888,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.teams,Work in a team,8db460460982,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.voiceChat,Voice chat,9bdbc177e89d,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.withExcalidrawPlus,with Excalidraw+,3ec2522197c2,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.excalidrawPlusMcp,Excalidraw+ MCP,5fcca3f5aae8,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.cli,Excalidraw CLI,09a7e71138da,,,,0,,20261125T010930Z_a74bb8e
-promoBanner.cliTagline,for humans & AI,a441d6837d0d,,,,0,,20261125T010930Z_a74bb8e
+alerts.imageDoesNotContainScene,"This image does not seem to contain any drawing data. Was ""Include drawing data"" turned on when it was exported?",a4e148ec7188,long,long;error_message,1,0,,20261229T001230Z_40f57a4
+imageExportDialog.label.embedScene,Include drawing data,dc8022695042,short,short,2,0,,20261229T001230Z_40f57a4
+labels.tryExcalidrawPlus,Try Excalidraw+,8d6a1b24e40c,short,noninferiority_holdout,5,0,,20261229T001230Z_40f57a4
+labels.addSelectionToLibrary,Add selection to library,3a0ae68f91a7,,,,0,,20261229T001230Z_40f57a4
+labels.arrange,Arrange,d557a972ab06,,,,0,,20261229T001230Z_40f57a4
+labels.convertToPieSlice,Convert to pie slice,02133dcbc7f4,,,,0,,20261229T001230Z_40f57a4
+labels.zoomToFitEnlarge,Zoom to fit all elements (enlarge),01b619fa4901,,,,0,,20261229T001230Z_40f57a4
+alerts.collabNewerVersion,A collaborator is on a newer version of Excalidraw. Reload the page to keep collaborating.,04a1b9f52118,,,,0,,20261229T001230Z_40f57a4
+errors.saveFileError,Couldn't save the file. Please try again.,e6a386c4ed02,,,,0,,20261229T001230Z_40f57a4
+errors.exportFileChanged,The PNG wasn't exported because the file has newer changes.,04c6c7fac6a1,,,,0,,20261229T001230Z_40f57a4
+canvasError.pngTooLarge,"This PNG is too large to export. Try a smaller selection, a lower scale, or SVG.",338fb506554a,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.pngExported,PNG exported,54471c686546,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.cancelPng,Cancel PNG export,73d6f6c3ea7a,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.cancelPngSave,Cancel PNG save,f10278b61f46,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.finishingPng,Finishing PNG export,6f3d42478c95,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.backgroundExport,Run in background,c7b156d3191b,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.stopPng.title,Stop PNG export?,2629e2f27d98,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.stopPng.message,"The new PNG isn't finished. If you're replacing {{fileName}}, its old contents are already gone.",aec23fb8bee6,,,,1,,20261229T001230Z_40f57a4
+imageExportDialog.stopPng.keep,Keep exporting,58fe18943642,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.stopPng.stop,Stop export,7c73ca8924cc,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.savePng,Save PNG,f38f79763d12,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.largeClipboard.title,This image is too large for the clipboard,314a0fbd3bcb,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.largeClipboard.message,Large images can use a lot of memory and fail to paste. Excalidraw limits clipboard copies to {{limit}} megapixels.,537c6f6db860,,,,1,,20261229T001230Z_40f57a4
+imageExportDialog.largeClipboard.saveHint,Copy a smaller image or save a PNG for full resolution.,15a0fdd7ff56,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.largeClipboard.copy,Copy at {{width}} × {{height}},ca19ed0fa6ad,,,,1,,20261229T001230Z_40f57a4
+imageExportDialog.largePng.title,Export a very large PNG?,6583a1756542,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.largePng.overLimit,This PNG exceeds the size limit,db7c5905e8ef,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.largePng.message,"Exporting this many pixels can take a while. Some apps may have trouble opening the image. If the size looks unexpected, check for distant elements.",21a8d09a3541,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.largePng.reduce,You can export this drawing at 1× instead. Your usual scale will stay the same.,ddd77a3ce562,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.largePng.atOne,Export at 1× ({{width}} × {{height}}),43df57da963b,,,,1,,20261229T001230Z_40f57a4
+imageExportDialog.largePng.proceed,Export anyway,9f33a05694a8,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.label.scaleMatchesDisplay,{{scale}}× matches this screen,c9064540d283,,,,1,,20261229T001230Z_40f57a4
+imageExportDialog.label.fileType,File type,ea1df05210c2,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.title.copySvgToClipboard,Copy SVG to clipboard,8e6e6b4b4fee,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.button.download,Download {{type}},0efdd071c7c4,,,,1,,20261229T001230Z_40f57a4
+imageExportDialog.hint.embedScene,Import the file later to edit the drawing,b6d03e3118e7,,,,0,,20261229T001230Z_40f57a4
+stats.arcSweep,Sweep,310b02ef1be9,,,,0,,20261229T001230Z_40f57a4
+stats.arcStart,Start,e4bb9f1ece9a,,,,0,,20261229T001230Z_40f57a4
+stats.arcShowInDegrees,{{property}} (click for degrees),e130d0125275,,,,1,,20261229T001230Z_40f57a4
+stats.arcShowInPercent,{{property}} (click for percent),c6b08033db1d,,,,1,,20261229T001230Z_40f57a4
+toast.pastedAsTextElements,Pasted as separate text elements.,c442eaad7315,,,,0,,20261229T001230Z_40f57a4
+toast.pasteAsSingleText,Paste as a single text element,3d950e154685,,,,0,,20261229T001230Z_40f57a4
+fontList.favoriteFonts,Favorites,7a1f2a83aca9,,,,0,,20261229T001230Z_40f57a4
+fontList.loadMore,Browse more fonts,796d231979f6,,,,0,,20261229T001230Z_40f57a4
+fontList.loadingMore,Loading…,ba3bbbe10d8b,,,,0,,20261229T001230Z_40f57a4
+fontList.searchForMore,Use search for more,13548673d9c9,,,,0,,20261229T001230Z_40f57a4
+fontList.addToFavorites,Drag to favorite,e56d2bc02e6d,,,,0,,20261229T001230Z_40f57a4
+fontList.removeFromFavorites,Remove favorite,5bc0aa08d678,,,,0,,20261229T001230Z_40f57a4
+fontList.searchResults,Search results,e978b00de465,,,,0,,20261229T001230Z_40f57a4
+fontList.moreResults,"+{{count}} more, keep typing to narrow",802798664f09,,,,1,,20261229T001230Z_40f57a4
+fontList.didYouMean,Did you mean…,85f96d613646,,,,0,,20261229T001230Z_40f57a4
+fontList.searching,Searching…,c31723ab3302,,,,0,,20261229T001230Z_40f57a4
+imageExportDialog.header,Export,3664895579f0,,,,0,,20261229T001230Z_40f57a4
+fontList.topPicksTip,Drag a font to pin,88ca214044f0,,,,0,,20261229T001230Z_40f57a4
